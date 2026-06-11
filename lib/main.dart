@@ -58,6 +58,7 @@ class _MyApplicationState extends State<MyApplication>
           ],
 
           bottom: TabBar(
+            // Used to create the TABS
             indicatorColor: Colors.purpleAccent,
             unselectedLabelColor: Colors.white,
             labelColor: Colors.red,
@@ -73,6 +74,7 @@ class _MyApplicationState extends State<MyApplication>
         ),
         // body: Center(child: Text(mText)),
         body: TabBarView(
+          // Used to define the content of each tab
           controller: tControl,
           children: [
             Center(child: Text('Welcome to Home Page')),
